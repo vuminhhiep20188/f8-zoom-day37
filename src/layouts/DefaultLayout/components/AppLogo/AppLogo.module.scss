@@ -1,0 +1,52 @@
+.logoContainer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    transition: opacity 0.3s;
+  
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+  
+  .logo {
+    width: 46px;
+    height: 46px;
+    background: linear-gradient(135deg, #fe2c55 0%, #ff6b00 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(254, 44, 85, 0.3);
+  }
+  
+  .logoIcon {
+    font-size: 22px;
+    font-weight: 800;
+    color: white;
+  }
+  
+  .logoText {
+    display: flex;
+    flex-direction: column;
+  
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+  
+  .mainText {
+    font-size: 14px;
+    font-weight: 700;
+    color: #333;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+  
+  .subText {
+    font-size: 11px;
+    font-weight: 500;
+    color: #757575;
+    line-height: 1;
+  }

@@ -1,0 +1,227 @@
+.modalDemo {
+    padding: 20px 0;
+  }
+  
+  .title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 50px;
+  }
+  
+  .demoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+  
+  .demoCard {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s;
+  
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+  }
+  
+  .demoHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+  
+    h3 {
+      font-size: 18px;
+      color: #333;
+      margin: 0;
+      flex: 1;
+    }
+  }
+  
+  .badge {
+    padding: 4px 12px;
+    background: linear-gradient(135deg, #fe2c55 0%, #ff6b00 100%);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 12px;
+    text-transform: uppercase;
+  }
+  
+  .demoDesc {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .btnDemo {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #fe2c55 0%, #ff6b00 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(254, 44, 85, 0.4);
+    }
+  }
+  
+  // Modal Content Styles
+  .modalContent {
+    padding: 40px;
+  
+    h2 {
+      font-size: 28px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+  
+    p {
+      color: #666;
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+  
+    ul {
+      margin: 20px 0;
+      padding-left: 25px;
+  
+      li {
+        color: #666;
+        font-size: 15px;
+        line-height: 1.8;
+        margin-bottom: 10px;
+      }
+    }
+  
+    strong {
+      color: #333;
+      font-weight: 600;
+    }
+  }
+  
+  .btnClose {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #fe2c55 0%, #ff6b00 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 25px;
+  
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(254, 44, 85, 0.4);
+    }
+  }
+  
+  // Custom Modal Styles
+  .customModal {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    max-width: 500px;
+  }
+  
+  .customOverlay {
+    background: rgba(102, 126, 234, 0.3);
+    backdrop-filter: blur(10px);
+  }
+  
+  .customHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  
+    h2 {
+      color: white;
+      margin: 0;
+    }
+  }
+  
+  .closeIcon {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    &:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: rotate(90deg);
+    }
+  }
+  
+  .customContent {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 25px 0;
+  }
+  
+  .infoBox {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+  
+    h4 {
+      color: white;
+      font-size: 16px;
+      margin: 0 0 8px 0;
+    }
+  
+    p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 14px;
+      margin: 0;
+    }
+  }
+  
+  .infoIcon {
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+  
+  .btnCustom {
+    background: white;
+    color: #667eea;
+  
+    &:hover {
+      background: rgba(255, 255, 255, 0.95);
+    }
+  }

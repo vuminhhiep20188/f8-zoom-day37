@@ -1,0 +1,142 @@
+.home {
+    padding: 20px 0;
+  }
+  
+  .hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #fe2c55 0%, #ff6b00 100%);
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 60px;
+  }
+  
+  .title {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+  
+    @media (max-width: 768px) {
+      font-size: 32px;
+    }
+  }
+  
+  .subtitle {
+    font-size: 20px;
+    margin-bottom: 40px;
+    opacity: 0.95;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  
+    @media (max-width: 768px) {
+      font-size: 16px;
+    }
+  }
+  
+  .buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .btnPrimary,
+  .btnSecondary {
+    padding: 15px 35px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+  }
+  
+  .btnPrimary {
+    background: white;
+    color: #fe2c55;
+  
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+    }
+  }
+  
+  .btnSecondary {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 2px solid white;
+  
+    &:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-3px);
+    }
+  }
+  
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+  
+  .feature {
+    text-align: center;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s;
+  
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    }
+  }
+  
+  .featureIcon {
+    font-size: 60px;
+    margin-bottom: 20px;
+  }
+  
+  .feature h3 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .feature p {
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  .info {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  
+    h2 {
+      font-size: 28px;
+      color: #333;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+  }
+  
+  .list {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+  
+    li {
+      padding: 15px 0;
+      font-size: 16px;
+      color: #333;
+      border-bottom: 1px solid #f0f0f0;
+  
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
